@@ -1,0 +1,3 @@
+pentest-reports/
+__pycache__/
+*.pyc
